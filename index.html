@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="./Style/contact.css">
+    <link rel="stylesheet" href="./Style/Hero.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+    <link rel="icon" type="image/png" href="iconImages/android-chrome-512x512.png"/>
+
+    
+    <!-- cdn from smtpjs.com  -->
+    <script src="SendMail.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script type="text/javascript">
+       (function(){
+          emailjs.init("9w-L9P1BbZ53NZJUG"); // replace with your user ID
+       })();
+    </script>
+</head>
+<body>
+
+
+    <header>
+        <nav>
+            <div class="logo">
+                SAMREEN
+            </div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#research">Research</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <!-- <button id="theme-toggle" class="theme-toggle"><i class="fas fa-moon"></i></button> -->
+
+            <div class="mode-toggle">
+                <input type="checkbox" id="mode-toggle" />
+                <label for="mode-toggle" class="toggle">
+                    <!-- <span class="toggle-label day">DAY MODE</span>
+                    <span class="toggle-label night">NIGHT MODE</span> -->
+                    <span class="thumb">
+                        <span class="icon sun"></span>
+                        <span class="icon moon"></span>
+                    </span>
+                </label>
+            </div>
+
+
+
+
+
+
+            <div class="mobile-nav-icons">
+                <i class="fas fa-home" data-section="#hero"></i>
+                <i class="fas fa-briefcase" data-section="#experience"></i>
+                <i class="fas fa-brain" data-section="#skills"></i>
+                <i class="fas fa-lightbulb" data-section="#projects"></i>
+                <i class="fas fa-graduation-cap" data-section="#education"></i>
+                <i class="fas fa-trophy" data-section="#achievements"></i>
+                <i class="fas fa-microscope" data-section="#research"></i>
+                <i class="fas fa-envelope" data-section="#contact"></i>
+            </div>
+        </nav>
+    </header>
+
+    <section id="hero">
+        <div class="card-dark hero-content">
+            <div class="card-dark-inner">
+                <div class="card-logo">
+                    <img src="ProfilePic.png" alt="Profile Photo" class="profile-image">
+                    <div class="card-title-main">
+                        <h1>Samreen Taj F</h1>
+                    </div>
+                    <div class="card-title-sub">
+                        <h2>R&D Engineer @ HP (via TekSystems)</h2>
+                    </div>
+                </div>
+                <div class="card-info-bar">
+                <p class="card-tagline">
+                    2+ years of total experience, including 1.9 years of hands-on R&D work in system-level printer automation, Windows internals, and device–PC communication.
+                </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience">
+        <h2>Professional Experience</h2>
+            <div class="experience-slider">
+                <button class="slider-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                <button class="slider-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+                <div class="slider-container">
+                    <div class="experience-item active">
+                        <div class="experience-card">
+                            <h3>Software Engineer</h3>
+                            <p class="experience-company">HP (via TEKsystems), Bangalore</p>
+                            <p class="experience-date">Feb 2024 - Present</p>
+                            <ul>
+                                <li>Contributed to identify and resolve challenging software defects to ensure seamless project delivery.</li>
+                                <li>Actively assisting in high-priority project, focusing system performance and meticulous problem-solving.</li>
+                                <li>C#, UWP, Printer Domain</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="experience-item">
+                        <div class="experience-card">
+                            <h3>Web Developer</h3>
+                            <p class="experience-company">SJ Dariyath Innovative Creations, Bangalore</p>
+                            <p class="experience-date">Oct 2023 - Feb 2024</p>
+                            <ul>
+                                <li>Building and maintaining web solutions for digital campaigns.</li>
+                                <li>Ensured seamless front-end and back-end integration to optimize performance.</li>
+                                <li>ReactJS, NodeJs</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="experience-item">
+                        <div class="experience-card">
+                            <h3>Software Engineer Intern</h3>
+                            <p class="experience-company">Globalsoft Frameworx Pvt. Ltd, Bangalore</p>
+                            <p class="experience-date">Apr 2021 - Jul 2021</p>
+                            <ul>
+                                <li>Worked with consulting team to ensure quality in the column file, by creating a tool to automate the file migration process.</li>
+                                <li>Python, Postman, APIs, Xml, Json</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="experience-item">
+                        <div class="experience-card">
+                            <h3>Web Development Intern</h3>
+                            <p class="experience-company">TechieAid, Bangalore</p>
+                            <p class="experience-date">Oct 2020 - Nov 2020</p>
+                            <ul>
+                                <li>Worked with development team to contribute our skills as developer in the project by completing the regular tasks assigned.</li>
+                                <li>Html, Javascript, Css, Reactjs</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-dots">
+                    <span class="dot active" data-slide="0"></span>
+                    <span class="dot" data-slide="1"></span>
+                    <span class="dot" data-slide="2"></span>
+                    <span class="dot" data-slide="3"></span>
+                </div>
+            </div>
+    </section>
+
+    <section id="skills">
+        <!-- <div class="container"> -->
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <img class="skill-icon" src="./iconImages/dotnet.png" alt=".NET">
+                    <p>.NET</p>
+                </div>
+                <div class="skill-item">
+                    <img class="skill-icon" src="./iconImages/cSharp.png" alt="C#">
+                    <p>C#</p>
+                </div>
+                <div class="skill-item">
+                    <img class="skill-icon" src="./iconImages/html.png" alt="HTML">
+                    <p>HTML</p>
+                </div>
+                <div class="skill-item">
+                    <img class="skill-icon" src="./iconImages/css.png" alt="CSS">
+                    <p>CSS</p>
+                </div>
+                <div class="skill-item">
+                    <img class="skill-icon" src="./iconImages/javascript.png" alt="JavaScript">
+                    <p>JavaScript</p>
+                </div>
+                <div class="skill-item">
+                    <img class="skill-icon" src="./iconImages/react.png" alt="React">
+                    <p>React</p>
+                </div>
+                <div class="skill-item">
+                    <img class="skill-icon" src="./iconImages/mysql.png" alt="MySQL">
+                    <p>MySQL</p>
+                </div>
+                <div class="skill-item">
+                    <img class="skill-icon" src="./iconImages/devops.png" alt="DevOps">
+                    <p>DevOps</p>
+                </div>
+                <div class="skill-item">
+                   <img class="skill-icon" src="./iconImages/python.png" alt="Python">
+                   <p>Python</p>
+                </div>
+                <div class="skill-item">
+                    <img class="skill-icon" src="./iconImages/certificate.png" alt="Certificates">
+                    <p>Certificates</p>
+                </div>
+                <div class="skill-item">
+                    <img class="skill-icon" src="./iconImages/api.png" alt="API">
+                    <p>API</p>
+                </div>
+                <div class="skill-item">
+                    <img class="skill-icon" src="./iconImages/wifi.png" alt="Networking">
+                    <p>Networking</p>
+                </div>
+                <div class="skill-item">
+                    <img class="skill-icon" src="./iconImages/print.png" alt="Printing">
+                    <p>Printing</p>
+                </div>
+                <div class="skill-item">
+                    <img class="skill-icon" src="./iconImages/github.png" alt="GitHub">
+                    <p>GitHub</p>
+                </div>
+                <div class="skill-item">
+                    <img class="skill-icon" src="./iconImages/azure.png" alt="Azure">
+                    <p>Azure</p>
+                </div>                                  
+            </div>
+
+    </section>
+
+    <section id="projects">
+        <h2>Projects Timeline</h2>
+        <div class="projects-timeline">
+            <div class="timeline-item left">
+                <div class="timeline-content">
+                    <div class="timeline-date">2024 - Present</div>
+                    <div class="project-card">
+                        <img src="ProjectImages/easyStart.png" alt="Deploy Agent Bootstrapper">
+                        <h3>Deploy Agent (Bootstrapper Console Application)</h3>
+                        <p>A windows installer application to install drivers on adding a printer via network or USB. App checks printer requirements, based on prerequisite checks Easy Start Windows App is launched.</p>
+                        <div class="tech-stack">
+                            <span>C#</span>
+                            <span>Windows</span>
+                            <span>Installer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item right">
+                <div class="timeline-content">
+                    <div class="timeline-date">2024 - Present</div>
+                    <div class="project-card">
+                        <img src="ProjectImages/hpsmart.png" alt="HP Smart Application">
+                        <h3>HP Smart</h3>
+                        <p>A Windows application to enhance printer functionality and improve overall user experience - C#, UWP, web, telemetry, API, SPT, Logging.</p>
+                        <div class="tech-stack">
+                            <span>C#</span>
+                            <span>UWP</span>
+                            <span>API</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item left">
+                <div class="timeline-content">
+                    <div class="timeline-date">2024 - Present</div>
+                    <div class="project-card">
+                        <img src="ProjectImages/psa.png" alt="Print Support App">
+                        <h3>PSA - Print Support App</h3>
+                        <p>To align with Windows IPP Class Driver upgrades, enhancing the print experience by enabling advanced printer features not available in default Windows print dialogs.</p>
+                        <div class="tech-stack">
+                            <span>Windows</span>
+                            <span>IPP</span>
+                            <span>Driver</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item right">
+                <div class="timeline-content">
+                    <div class="timeline-date">2023 - 2024</div>
+                    <div class="project-card">
+                        <img src="ProjectImages/dariyath.png" alt="Full Stack Website">
+                        <h3>Full Stack Website (SJ Innovations)</h3>
+                        <p>A project for understanding and structuring the data to make it user readable - Html, Bootstrap, Python, FastApi.</p>
+                        <div class="tech-stack">
+                            <span>HTML</span>
+                            <span>Bootstrap</span>
+                            <span>Python</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item left">
+                <div class="timeline-content">
+                    <div class="timeline-date">2021(Feb-June)</div>
+                    <div class="project-card">
+                        <img src="ProjectImages/informatica.png" alt="Data Analysis Project">
+                        <h3>Analysis of Business Entity Synchronization Data from D&B</h3>
+                        <p>A project for understanding and structuring the data to make it user readable - Html, Bootstrap, Python, FastApi.</p>
+                        <div class="tech-stack">
+                            <span>Python</span>
+                            <span>FastAPI</span>
+                            <span>Data Analysis</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education">
+        <div class="container">
+            <h2>Education</h2>
+            <div class="education-item">
+                <h3>Master of Computer Application</h3>
+                <p class="education-institution">Bangalore Institute Of Technology</p>
+                <p class="education-date">2021-2023</p>
+                <p class="education-grade">CGPA: 8.3</p>
+            </div>
+            <div class="education-item">
+                <h3>Bachelor of Computer Application</h3>
+                <p class="education-institution">SRN Adarsh College</p>
+                <p class="education-date">2017-2020</p>
+                <p class="education-grade">CGPA: 7.98</p>
+            </div>
+            <div class="education-item">
+                <h3>Pre-University Board</h3>
+                <p class="education-institution">Sitadevi Ratanchand Nahar Adarsh PU College</p>
+                <p class="education-date">2015-2017</p>
+                <p class="education-grade">Percentage: 79.5%</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="achievements">
+        <div class="container">
+            <h2>Achievements</h2>
+            <div class="achievements-grid">
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Social Initiatives</h3>
+                    <ul>
+                        <li>Recipient of the Distinguished Volunteer Award from the National Service Scheme (NSS) Unit</li>
+                        <li>Awarded the Certificate of Excellence for Exceptional Care giving to Students with Diverse Abilities</li>
+                    </ul>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Extracurricular Engagements</h3>
+                    <ul>
+                        <li>Leading Member of Cultural and Technical Club, organising various technical showdowns to encourage and upskill students in different technologies (2021-2023)</li>
+                        <li>Treasurer of Cultural Club (MERAKI), coordinating and encouraging students to expand their competencies (2017 - 2020)</li>
+                        <li>Member of Tantr-Utsava, team organising inter-college festives and contests (2018-2020)</li>
+                    </ul>
+                </div>            
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>Professional Achievements</h3>
+                    <ul>
+                        <li>Resolved 50+ complex system defects impacting device workflows and performance</li>
+                        <li>Improved printer onboarding speed by 40% by automating prerequisite checks, driver downloads, and setup flows</li>
+                        <li>Reduced user intervention steps from 5+ manual actions to a single automated workflow</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="research">
+        <div class="container">
+            <h2>Research & Publications</h2>
+            <div class="research-item">
+                <div class="research-content">
+                    <h3>Artificial Intelligence In Electric Cars (Past, Present And Future)</h3>
+                    <p class="research-type">Survey Paper</p>
+                    <p class="research-link">DOI: 10.17148/IARJSET.2022.9907</p>
+                </div>
+            </div>
+            <div class="research-item">
+                <div class="research-content">
+                    <h3>Migrating Informatica Business Entity Structure From On-Prem To Cloud</h3>
+                    <p class="research-link">DOI: 10.17148/IARJSET.2023.10785</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+            <div class="row">           
+
+                 <div class="col-xl-6 p-2 text-white mx-1">
+
+                            <h1 class="mt-4"><b> GET IN TOUCH </b></h1>
+
+                            <h4 class="my-4">Got feedback or ideas? I’d love to hear how I can make this better.</h4>
+
+                            <p class="my-4">Curiosity drives innovation—and your feedback keeps that curiosity alive. 
+                                Every insight helps shape better ideas, smarter designs, and stronger solutions.</p>                            
+                        </div>
+
+                        <div class="col-xl-3 p-2 social-icons">
+                            <a href="tel:9880695178" title="Phone">
+                                <i class="fas fa-phone"></i>
+                                <span>9880695178</span>
+                            </a>
+                            <a href="mailto:samreentaj028@gmail.com" title="Email">
+                                <i class="fas fa-envelope"></i>
+                                <span>samreentaj028@gmail.com</span>
+                            </a>
+                            <a href="#" title="LinkedIn">
+                                <i class="fab fa-linkedin"></i>
+                                <span>LinkedIn</span>
+                            </a>
+                            <a href="#" title="GitHub">
+                                <i class="fab fa-github"></i>
+                                <span>GitHub</span>
+                            </a>
+                            <a href="#" title="HackerRank">
+                                <i class="fab fa-hackerrank"></i>
+                                <span>HackerRank</span>
+                            </a>
+                            <a href="#" title="LeetCode">
+                                <i class="fas fa-code"></i>
+                                <span>LeetCode</span>
+                            </a>
+                         </div>
+
+                    <div class="col-xl-3 p-2 testimonial-form">
+
+                        <h3>Leave a Testimonial</h3>
+
+                        <form id="testimonial-form">
+
+                            <div class="form-group">
+
+                                <input type="text" placeholder="Your Name" name="name" required>
+
+                            </div>
+<!-- 
+                            <div class="form-group">
+
+                                <input type="email" placeholder="Sanreentaj206@gmail.com" name="email" disabled>
+
+                            </div> -->
+
+                            <div class="form-group">
+
+                                <textarea placeholder="Your Message" rows="4" name="message" required></textarea>
+
+                            </div>
+
+                            <button type="submit" class="submit-btn">Submit Testimonial</button>
+
+                        </form>
+
+                        <p id="form-status"></p>
+
+                    </div>               
+            </div>
+    </section>    
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 Samreen Taj F. All rights reserved.</p>           
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

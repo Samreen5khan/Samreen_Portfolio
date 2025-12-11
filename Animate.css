@@ -1,0 +1,76 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #7fd3e8;
+  font-family: system-ui, sans-serif;
+}
+
+.scene {
+  position: relative;
+  width: 400px;
+  height: 260px;
+  overflow: hidden;
+}
+
+/* skills behind the paper */
+.skills {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  opacity: 0;
+  animation: skills-in 0.7s 0.4s forwards ease-out;
+}
+
+/* flat circular container for skills so the reveal looks round */
+.skills::before {
+  content: "";
+  position: absolute;
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  background: #ffffff;
+  z-index: -1;
+}
+
+/* full paper layer */
+.paper {
+  position: absolute;
+  inset: 0;
+  background: #f9f0e0;
+  /* approximate rough ring by using border-image with a ripped-circle png/svg if you have one */
+  /* border-image can be added here for more realism [web:38][web:35] */
+  animation: tear-circle 0.9s forwards ease-out;
+}
+
+/* inner circular hole using clip-path: we animate from tiny to large */
+.paper {
+  clip-path: circle(0% at 50% 50%);
+}
+
+/* keyframes make the circle grow (like tearing around a circle) */
+@keyframes tear-circle {
+  0% {
+    clip-path: circle(0% at 50% 50%);
+  }
+  60% {
+    clip-path: circle(35% at 50% 50%);
+    transform: scale(1.02);
+  }
+  100% {
+    clip-path: circle(55% at 50% 50%);
+    transform: scale(1);
+  }
+}
+
+/* fade / pop in skills */
+@keyframes skills-in {
+  from { opacity: 0; transform: scale(0.9); }
+  to   { opacity: 1; transform: scale(1); }
+}
